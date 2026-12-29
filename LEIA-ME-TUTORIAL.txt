@@ -1,0 +1,28 @@
+COSTA BELA ROLEPLAY — PROJETO ANDROID
+
+IMPORTANTE
+Este ZIP contém o projeto-fonte Android pronto para abrir no Android Studio. Não contém um APK compilado. Para gerar o APK, é necessário Android Studio com Android SDK e Gradle; este ambiente não tem essas ferramentas instaladas.
+
+COMO GERAR O APK NO COMPUTADOR
+1. Instale o Android Studio pelo site oficial: https://developer.android.com/studio
+2. Extraia o arquivo CostaBelaRoleplayAndroid.zip numa pasta.
+3. Abra o Android Studio e escolha “Open”. Selecione a pasta CostaBelaRoleplayAndroid (a que contém settings.gradle).
+4. Aguarde o Gradle sincronizar. Se pedir, instale Android SDK Platform 35 e aceite as licenças.
+5. No menu, escolha Build > Build Bundle(s) / APK(s) > Build APK(s).
+6. Aguarde a compilação. Clique em “locate” na notificação do Android Studio para encontrar o arquivo app-debug.apk.
+7. Envie app-debug.apk para o celular Android.
+
+COMO INSTALAR NO CELULAR
+1. Baixe app-debug.apk no Android.
+2. Abra o arquivo APK pelo app Arquivos/Downloads.
+3. Se o Android bloquear, entre em Configurações e permita “Instalar apps desconhecidos” para o app usado para abrir o APK (por exemplo, Chrome ou Arquivos).
+4. Volte ao APK, toque em Instalar e depois Abrir.
+5. O jogo abre em tela cheia e paisagem. Mantenha a internet ligada porque a versão HTML carrega a biblioteca Three.js e a fonte pela internet.
+
+ESTRUTURA
+- app/src/main/assets/index.html: jogo HTML atualizado e logo dentro do HTML.
+- app/src/main/java/.../MainActivity.java: invólucro Android WebView.
+- app/src/main/AndroidManifest.xml: permissões, tela cheia e orientação paisagem.
+
+REQUISITOS
+Android 6.0 (API 23) ou superior. A primeira compilação precisa de internet para baixar componentes Gradle/Android, conforme a instalação do Android Studio.

@@ -1,0 +1,49 @@
+COSTA BELA ROLEPLAY — GERAR APK SEM ANDROID STUDIO
+==================================================
+
+Este projeto usa o GitHub Actions para compilar o APK na nuvem.
+O processo pode ser feito pelo navegador do celular. Você precisa
+ter uma conta GitHub e internet.
+
+1. Acesse https://github.com e entre ou crie uma conta.
+
+2. Crie um repositório:
+   - Toque no + e escolha New repository.
+   - Nome: CostaBelaRoleplay
+   - Escolha Public (ou Private, se preferir).
+   - Toque em Create repository.
+
+3. Envie os arquivos:
+   - Extraia o ZIP deste projeto.
+   - No repositório, escolha Add file > Upload files.
+   - Envie todo o conteúdo de dentro da pasta CostaBelaRoleplayCloudBuild,
+     incluindo a pasta .github.
+   - Confirme em Commit changes.
+   - O arquivo .github/workflows/android.yml deve permanecer exatamente
+     nesse caminho. Se o seletor do celular ocultar .github, use o navegador
+     em modo computador ou um gerenciador de arquivos que mostre ocultos.
+
+4. Compile:
+   - Abra a aba Actions no repositório.
+   - Habilite Actions, se o GitHub solicitar.
+   - Escolha "Gerar APK - Costa Bela Roleplay".
+   - Toque em Run workflow e confirme.
+
+5. Baixe:
+   - Aguarde a execução terminar com marca verde.
+   - Abra a execução concluída.
+   - Em Artifacts, toque em Costa-Bela-Roleplay-APK.
+   - Extraia o ZIP baixado para obter app-debug.apk.
+
+6. Instale:
+   - Abra app-debug.apk no Android.
+   - Se solicitado, permita instalação desta fonte nas configurações do Android.
+   - Volte e toque em Instalar.
+
+IMPORTANTE:
+- O APK debug serve para instalar e testar, mas não é um pacote assinado
+  para publicação na Google Play.
+- O APK só fica disponível depois que o GitHub Actions concluir a compilação.
+- O GitHub Actions não instala o app automaticamente no seu celular.
+- Para manter o código privado, crie um repositório Private.
+- Se falhar, abra a execução em Actions e veja o log de erro.
